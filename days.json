@@ -638,5 +638,13 @@
   "h": 443,
   "paper": "il t quotidiano",
   "pages": 1
+ },
+ {
+  "date": "2026-12-18",
+  "src": "images/2026-12-18.jpg",
+  "w": 297,
+  "h": 175,
+  "paper": "qn quotidiano nazionale",
+  "pages": 2
  }
 ]
